@@ -41,3 +41,4 @@ VIZTUBE downloads videos, playlists, music and audio from YouTube and other site
 ![VIZTUBE](share/screenshots/internet_usage.png)
 
 ![VIZTUBE](share/screenshots/settings.png)
+
